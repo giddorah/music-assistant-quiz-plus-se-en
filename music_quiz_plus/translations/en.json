@@ -1,1 +1,35 @@
-
+{
+  "manifest": {
+    "name": "Music Quiz Plus",
+    "description": "Companion screen for your TV, smart song snippets and new game modes for the music quiz: Guess the Year, AI Trivia, Who's Singing?, Intro Blitz, Distorted Music, and Complete the Lyrics. Team play is also supported."
+  },
+  "config_entries": {
+    "access_code": {
+      "label": "Companion screen access code",
+      "description": "Optional. With an access code, the address is http://<IP-adress>:8097/quizplus/<Kod>. Without a code, use .../quizplus/tv. Letters and numbers only."
+    },
+    "show_options": {
+      "label": "Show answer options on screen",
+      "description": "Off: Players can only see the answer options on their own phones. On: The screen displays the options, just like the presentation mode of the built-in quiz. In Guess the Song, this means displaying the song titles."
+    },
+    "smart_start_builtin": {
+      "label": "Smart song snippets in the built-in music quiz",
+      "description": "Jumps to a recognizable part of the song in each round of the built-in music quiz (usually the first chorus), selected through audio analysis. Off: The built-in quiz starts each song from the beginning as usual."
+    },
+    "ai_engine": {
+      "label": "AI",
+      "description": "AI is used for the ”Background Trivia” and ”Who's Singing?” game modes, as well as the ”One-Hit Wonder” theme."
+    },
+    "ring_lights": {
+      "label": "Ring lights (Home Assistant)",
+      "description": "Optional. Light entities, such as the LED rings on Echo Dot devices, separated by commas. They indicate the current game phase: Blue = Lobby, Purple = Listening, Orange = Answering, Green = Reveal. Requires the Home Assistant provider."
+    },
+    "button_entities": {
+      "label": "Buttons (Home Assistant)",
+      "description": "Optional. Entities whose state changes trigger the next step in the game (Start, Reveal, Next), such as an Echo Dot action button exposed as an event or binary_sensor entity."
+    }
+  },
+  "page": {
+    "label": "Music Quiz Plus"
+  }
+}
