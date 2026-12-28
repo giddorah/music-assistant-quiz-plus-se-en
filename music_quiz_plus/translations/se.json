@@ -1,1 +1,35 @@
-
+{
+  "manifest": {
+    "name": "Musikquiz Plus",
+    "description": "Kompletterande fullskärmsvy för TV:n, smart låtutdrag och nya spellägen för musikquizet: Gissa året, AI-frågor, Vem sjunger?, Introblitz, Förvrängd musik och Fyll i låttexten. Kan även spelas i lag."
+  },
+  "config_entries": {
+    "access_code": {
+      "label": "Åtkomstkod för fullskärmsvyn",
+      "description": "Valfritt. Med en kod blir adressen http://<IP-adress>:8097/quizplus/<Kod>, utan kod .../quizplus/tv. Endast bokstäver och siffror tillåts."
+    },
+    "show_options": {
+      "label": "Visa svarsalternativ på TV'n",
+      "description": "Av: Alla ser endast svarsalternativen på sin egen mobil. På: TV'n visar svarsalternativen precis som i presentationsläget för det inbyggda musikquizet. I Gissa låten visas alltså låttitlarna."
+    },
+    "smart_start_builtin": {
+      "label": "Smart låtutdrag i det inbyggda musikquizet",
+      "description": "Hoppar till en lättigenkännlig del av låten i varje omgång av det inbyggda musikquizet (oftast den första refrängen), baserat på ljudanalys. Av: Det inbyggda quizet börjar som vanligt från låtens början."
+    },
+    "ai_engine": {
+      "label": "AI",
+      "description": "AI används för spellägena ”Bakgrundsfrågor” och ”Vem sjunger?” samt temat ”One-Hit Wonder”."
+    },
+    "ring_lights": {
+      "label": "Ringbelysning (Home Assistant)",
+      "description": "Valfritt. Ljuskällor, t.ex. LED-ringarna på Echo Dot-enheter, separerade med kommatecken. De visar spelets aktuella fas: Blått = Lobby, Lila = Lyssna, Orange = Svara, Grönt = Visa rätt svar. Kräver Home Assistant-providern."
+    },
+    "button_entities": {
+      "label": "Knappar (Home Assistant)",
+      "description": "Valfritt. Entiteter vars tillståndsändringar utlöser nästa steg i spelet (Starta, Visa rätt svar, Nästa), t.ex. åtgärdsknappen på en Echo Dot som en event- eller binary_sensor-entitet."
+    }
+  },
+  "page": {
+    "label": "Musikquiz Plus"
+  }
+}
